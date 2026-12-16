@@ -1,0 +1,123 @@
+{
+  "title": "16.12_new.json",
+  "link": "https://feed.io/",
+  "description": "feed.json",
+  "products": [
+    {
+      "id": "CC-011",
+      "title": "16.12_first_test product",
+      "description": "16.12_first_test product description",
+      "brand": "test brand",
+      "picture": "https://img.magnific.com/premium-vector/icon-design-test-paper_362714-11527.jpg?semt=ais_hybrid&w=740&q=80",
+      "tags": ["test1", "test2"],
+      "variants": [
+        {
+          "id": "AA-011",
+          "sku": "SKU-AA-01",
+          "price": "150.00 GBP",
+          "in_stock": "2",
+          "compare_price": "30.00 GBP",
+          "color": "brompton blue"
+        },
+        {
+          "id": "AA-021",
+          "sku": "SKU-AA-02",
+          "price": "145.00 GBP",
+          "in_stock": "5",
+          "compare_price": "1355.00 GBP",
+          "color": "newcolor16/12_new"
+        },
+        {
+          "id": "AA-031",
+          "sku": "SKU-AA-03",
+          "price": "60.00 GBP",
+          "in_stock": "100",
+          "compare_price": "0.00 GBP",
+          "color": "TTTTTTT"
+        },
+        {
+          "id": "AA-041",
+          "sku": "SKU-AA-04",
+          "price": "73.00 GBP",
+          "in_stock": "90",
+          "compare_price": "",
+          "color": "black&16"
+        },
+        {
+          "id": "AA-051",
+          "sku": "SKU-AA-05",
+          "price": "71.00 GBP",
+          "in_stock": "3",
+          "compare_price": "",
+          "color": "red & pepper"
+        },
+        {
+          "id": "AA-061",
+          "sku": "SKU-AA-06",
+          "price": "72.00 GBP",
+          "in_stock": "2",
+          "compare_price": "",
+          "color": "1"
+        }
+      ]
+    },
+    {
+      "id": "CC-021",
+      "title": "16.12_second_test product",
+      "description": "16.12_second_test product description ",
+      "brand": "test brand",
+      "picture": "https://img.magnific.com/premium-vector/green-folder-with-checklist-isolated-vector-white-background_349999-919.jpg?semt=ais_hybrid&w=740&q=80",
+      "tags": ["test tag 4", "test tag 5"],
+      "variants": [
+        {
+          "id": "AB - 011",
+          "sku": "SKU-AB-01",
+          "price": "90.00 GBP",
+          "compare_price": "90.00 GBP",
+          "in_stock": "4",
+          "color": "red"
+        },
+        {
+          "id": "AB - 021",
+          "sku": "SKU-AB-02",
+          "price": "400.00 GBP",
+          "compare_price": "600.00 GBP",
+          "in_stock": "in stock",
+          "color": "111111"
+        },
+        {
+          "id": "AB - 031",
+          "sku": "SKU-AB-03",
+          "price": "500.00 GBP",
+          "compare_price": "600.00 GBP",
+          "in_stock": "no",
+          "color": "2"
+        },
+        {
+          "id": "AB - 041",
+          "sku": "SKU-AB-04",
+          "price": "500.00 GBP",
+          "compare_price": "600.00 GBP",
+          "in_stock": "5",
+          "color": "3"
+        },
+        {
+          "id": "AB - 051",
+          "sku": "SKU-AB-05",
+          "price": "500.00 GBP",
+          "compare_price": "600.00 GBP",
+          "in_stock": "7",
+          "color": "4"
+        },
+        {
+          "id": "AB - 061",
+          "sku": "SKU-AB-06",
+          "price": "500.00 GBP",
+          "compare_price": "600.00 GBP",
+          "in_stock": "7",
+          "color": "5"
+        }
+      ]
+    }
+  ]
+}
