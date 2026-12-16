@@ -7,22 +7,21 @@
       "id": "CC-01",
       "title": "16.12_quantity_colorEnrichment - existing color/newColor/invalidColor/&Color/blankColor",
       "description": "test pre-release quantity - inStock description",
-      "brand": "test brand",
-      "picture": "https://img.magnific.com/premium-vector/icon-design-test-paper_362714-11527.jpg?semt=ais_hybrid&w=740&q=80",
+      "brand": "test brand"
       "variants": [
         {
           "id": "AA-01",
-          "price": "48.00 GBP",
-          "in_stock": "yes",
+          "price": "150.00 GBP",
+          "in_stock": "2",
           "compare_price": "30.00 GBP",
           "color": "brompton blue"
         },
         {
           "id": "AA-02",
-          "price": "45.00 GBP",
-          "in_stock": "Yes",
-          "compare_price": "355.00 GBP",
-          "color": "newcolor16/12"
+          "price": "145.00 GBP",
+          "in_stock": "5",
+          "compare_price": "1355.00 GBP",
+          "color": "newcolor16/12_new"
         },
         {
           "id": "AA-03",
