@@ -1,0 +1,199 @@
+{
+  "title": "16.12_new.json",
+  "link": "https://feed.io/",
+  "description": "feed.json",
+  "products": [
+    {
+      "id": "CC-011",
+      "title": "AA_16.12_first_test product",
+      "description": "16.12_first_test product description",
+      "brand": "test brand",
+      "product_vendor": "test vendor",
+      "sold_by": "test seller",
+      "link": "https://feed.io/CC-011",
+      "tags": "test1, test2",
+      "image_id": "IMG-01",
+      "picture": "https://img.magnific.com/premium-vector/icon-design-test-paper_362714-11527.jpg?semt=ais_hybrid&w=740&q=80",
+      "image_src_list": [
+        "https://img.magnific.com/premium-vector/icon-design-test-paper_362714-11527.jpg?semt=ais_hybrid&w=740&q=80",
+        "https://img.magnific.com/premium-vector/green-folder-with-checklist-isolated-vector-white-background_349999-919.jpg?semt=ais_hybrid&w=740&q=80"
+      ],
+      "variants": [
+        {
+          "id": "AA-011",
+          "sku": "SKU-AA-01",
+          "price": "150.00 GBP",
+          "compare_price": "30.00 GBP",
+          "in_stock": "2",
+          "weight": "10.0",
+          "weight_unit": "kg",
+          "color": "white",
+          "size": "S",
+          "material": "cotton",
+          "variant_image_src": "https://placehold.co/600x600.jpg?text=AA-011"
+        },
+        {
+          "id": "AA-021",
+          "sku": "SKU-AA-02",
+          "price": "145.00 GBP",
+          "compare_price": "1355.00 GBP",
+          "in_stock": "5",
+          "weight": "15.0",
+          "weight_unit": "kg",
+          "color": "white",
+          "size": "M",
+          "material": "polyester",
+          "variant_image_src": "https://placehold.co/600x600.jpg?text=AA-021"
+        },
+        {
+          "id": "AA-031",
+          "sku": "SKU-AA-03",
+          "price": "60.00 GBP",
+          "compare_price": "0.00 GBP",
+          "in_stock": "100",
+          "weight": "16.0",
+          "weight_unit": "kg",
+          "color": "green",
+          "size": "S",
+          "material": "silk",
+          "variant_image_src": "https://placehold.co/600x600.jpg?text=AA-031"
+        },
+        {
+          "id": "AA-041",
+          "sku": "SKU-AA-04",
+          "price": "73.00 GBP",
+          "compare_price": "",
+          "in_stock": "90",
+          "weight": "22.0",
+          "weight_unit": "kg",
+          "color": "green",
+          "size": "L",
+          "material": "cotton",
+          "variant_image_src": "https://placehold.co/600x600.jpg?text=AA-041"
+        },
+        {
+          "id": "AA-051",
+          "sku": "SKU-AA-05",
+          "price": "71.00 GBP",
+          "compare_price": "",
+          "in_stock": "3",
+          "weight": "22.0",
+          "weight_unit": "kg",
+          "color": "orange",
+          "size": "M",
+          "material": "silk",
+          "variant_image_src": "https://placehold.co/600x600.jpg?text=AA-051"
+        },
+        {
+          "id": "AA-061",
+          "sku": "SKU-AA-06",
+          "price": "72.00 GBP",
+          "compare_price": "",
+          "in_stock": "2",
+          "weight": "25.0",
+          "weight_unit": "kg",
+          "color": "orange",
+          "size": "L",
+          "material": "polyester",
+          "variant_image_src": "https://placehold.co/600x600.jpg?text=AA-061"
+        }
+      ]
+    },
+    {
+      "id": "CC-021",
+      "title": "AA_16.12_second_test product",
+      "description": "16.12_second_test product description ",
+      "brand": "test brand",
+      "product_vendor": "test vendor",
+      "sold_by": "test seller",
+      "link": "https://feed.io/CC-021",
+      "tags": "test3, test4",
+      "image_id": "IMG-01",
+      "picture": "https://img.magnific.com/premium-vector/green-folder-with-checklist-isolated-vector-white-background_349999-919.jpg?semt=ais_hybrid&w=740&q=80",
+      "image_src_list": [
+        "https://img.magnific.com/premium-vector/icon-design-test-paper_362714-11527.jpg?semt=ais_hybrid&w=740&q=80",
+        "https://img.magnific.com/premium-vector/green-folder-with-checklist-isolated-vector-white-background_349999-919.jpg?semt=ais_hybrid&w=740&q=80"
+      ],
+      "variants": [
+        {
+          "id": "AB - 011",
+          "sku": "SKU-AB-01",
+          "price": "90.00 GBP",
+          "compare_price": "90.00 GBP",
+          "in_stock": "4",
+          "weight": "300.0",
+          "weight_unit": "kg",
+          "color": "white",
+          "size": "S",
+          "material": "cotton",
+          "variant_image_src": "https://placehold.co/600x600.jpg?text=AB-011"
+        },
+        {
+          "id": "AB - 021",
+          "sku": "SKU-AB-02",
+          "price": "400.00 GBP",
+          "compare_price": "600.00 GBP",
+          "in_stock": "in stock",
+          "weight": "300.0",
+          "weight_unit": "kg",
+          "color": "white",
+          "size": "M",
+          "material": "polyester",
+          "variant_image_src": "https://placehold.co/600x600.jpg?text=AB-021"
+        },
+        {
+          "id": "AB - 031",
+          "sku": "SKU-AB-03",
+          "price": "500.00 GBP",
+          "compare_price": "600.00 GBP",
+          "in_stock": "no",
+          "weight": "300.0",
+          "weight_unit": "kg",
+          "color": "green",
+          "size": "S",
+          "material": "silk",
+          "variant_image_src": "https://placehold.co/600x600.jpg?text=AB-031"
+        },
+        {
+          "id": "AB - 041",
+          "sku": "SKU-AB-04",
+          "price": "500.00 GBP",
+          "compare_price": "600.00 GBP",
+          "in_stock": "5",
+          "weight": "300.0",
+          "weight_unit": "kg",
+          "color": "green",
+          "size": "L",
+          "material": "cotton",
+          "variant_image_src": "https://placehold.co/600x600.jpg?text=AB-041"
+        },
+        {
+          "id": "AB - 051",
+          "sku": "SKU-AB-05",
+          "price": "500.00 GBP",
+          "compare_price": "600.00 GBP",
+          "in_stock": "7",
+          "weight": "300.0",
+          "weight_unit": "kg",
+          "color": "orange",
+          "size": "M",
+          "material": "silk",
+          "variant_image_src": "https://placehold.co/600x600.jpg?text=AB-051"
+        },
+        {
+          "id": "AB - 061",
+          "sku": "SKU-AB-06",
+          "price": "500.00 GBP",
+          "compare_price": "600.00 GBP",
+          "in_stock": "7",
+          "weight": "300.0",
+          "weight_unit": "kg",
+          "color": "orange",
+          "size": "L",
+          "material": "polyester",
+          "variant_image_src": "https://placehold.co/600x600.jpg?text=AB-061"
+        }
+      ]
+    }
+  ]
+}
