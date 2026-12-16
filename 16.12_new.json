@@ -8,6 +8,7 @@
       "title": "16.12_first_test product",
       "description": "16.12_first_test product description",
       "brand": "test brand",
+      "weight": "1.0",
       "picture": "https://img.magnific.com/premium-vector/icon-design-test-paper_362714-11527.jpg?semt=ais_hybrid&w=740&q=80",
       "tags": ["test1", "test2"],
       "variants": [
@@ -66,6 +67,7 @@
       "title": "16.12_second_test product",
       "description": "16.12_second_test product description ",
       "brand": "test brand",
+      "weight": "300.0",
       "picture": "https://img.magnific.com/premium-vector/green-folder-with-checklist-isolated-vector-white-background_349999-919.jpg?semt=ais_hybrid&w=740&q=80",
       "tags": ["test tag 4", "test tag 5"],
       "variants": [
