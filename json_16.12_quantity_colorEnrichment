@@ -7,7 +7,7 @@
       "id": "CC-01",
       "title": "edited title 16.12_quantity_colorEnrichment - existing color/newColor/invalidColor/&Color/blankColor",
       "description": "edited description test pre-release quantity - inStock description",
-      "brand": "test brand"
+      "brand": "test brand",
       "variants": [
         {
           "id": "AA-01",
