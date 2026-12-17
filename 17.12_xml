@@ -1,0 +1,53 @@
+<rss xmlns:g="http://base.google.com/ns/1.0" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>17.12_xml</title>
+    <description>17.12_xml</description>
+
+  <item>
+    <g:id>QA-01</g:id>
+    <g:title>17.12_xml test High Pressure Bike Pump in blue</g:title>
+    <g:description>test High Pressure Bike Pump description</g:description>
+    <g:availability>2</g:availability>
+    <g:price>45.00 GBP</g:price>
+    <g:compare_price>600</g:compare_price>
+    <g:color>red</g:color>
+    <g:image>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxm_mDqmiwNEiHFGW-L9fng4ZC5cW-9N5IZQCIwu0fng&s</g:image>
+    <g:sku>sku-redColor</g:sku>
+    <g:size_guide>[{"product_size":"xmlM"},{"product_size":"L"},{"product_size":"XL"}]</g:size_guide>
+    <g:technical_specs>[{"frame_material":"xmlAluminum"},{"brakes":"xmlHydraulic Disc"}]</g:technical_specs>
+    <g:clothing_specs>[{"length_M":"xml100 inch"},{"length_L":"xml150 inch"}]</g:clothing_specs>
+  </item>
+
+  <item>
+    <g:id>QA-02</g:id>
+    <g:title>17.12_xml - test Heavy Duty Bike Lock in red</g:title>
+    <g:description>test Heavy Duty Bike Lock description</g:description>
+    <g:availability>2</g:availability>
+    <g:price>60.00 GBP</g:price>
+    <g:compare_price>800</g:compare_price>
+    <g:color>magic color</g:color>
+    <g:size_guide>[{"product_size":"xmlM"},{"product_size":"L"},{"product_size":"XL"}]</g:size_guide>
+    <g:technical_specs>[{"frame_material":"xmlAluminum"},{"brakes":"xmlHydraulic Disc"}}]</g:technical_specs>
+  </item>
+
+  <item>
+    <g:id>QA-03</g:id>
+    <g:title>17.12_xml - test USB Rechargeable Bike Light</g:title>
+    <g:description>test USB Rechargeable Bike Light description price</g:description>
+    <g:availability>2</g:availability>
+    <g:price>78.00 GBP</g:price>
+    <g:compare_price>900</g:compare_price>
+    <g:color>blue & shine</g:color>
+  </item>
+
+  <item>
+    <g:id>QA-03</g:id>
+    <g:title>17.12_xml - test USB Rechargeable Bike Light</g:title>
+    <g:description>test USB Rechargeable Bike Light description price</g:description>
+    <g:availability>2</g:availability>
+    <g:price>78.00 GBP</g:price>
+    <g:compare_price>1200</g:compare_price>
+    <g:color>&^&&767399</g:color>
+
+</channel>
+</rss>
