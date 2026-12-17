@@ -5,7 +5,7 @@
 
   <item>
     <g:id>QA-01</g:id>
-    <g:title>17.12_xml test High Pressure Bike Pump in blue</g:title>
+    <g:title>new 17.12_xml test High Pressure Bike Pump in blue</g:title>
     <g:description>test High Pressure Bike Pump description</g:description>
     <g:availability>2</g:availability>
     <g:price>45.00 GBP</g:price>
@@ -20,7 +20,7 @@
 
   <item>
     <g:id>QA-02</g:id>
-    <g:title>17.12_xml - test Heavy Duty Bike Lock in red</g:title>
+    <g:title>new 17.12_xml - test Heavy Duty Bike Lock in red</g:title>
     <g:description>test Heavy Duty Bike Lock description</g:description>
     <g:availability>2</g:availability>
     <g:price>60.00 GBP</g:price>
@@ -32,7 +32,7 @@
 
   <item>
     <g:id>QA-03</g:id>
-    <g:title>17.12_xml - test USB Rechargeable Bike Light</g:title>
+    <g:title>new 17.12_xml - test USB Rechargeable Bike Light</g:title>
     <g:description>test USB Rechargeable Bike Light description price</g:description>
     <g:availability>2</g:availability>
     <g:price>78.00 GBP</g:price>
@@ -42,7 +42,7 @@
 
   <item>
     <g:id>QA-04</g:id>
-    <g:title>17.12_xml - test USB Rechargeable Silver Light</g:title>
+    <g:title>new 17.12_xml - test USB Rechargeable Silver Light</g:title>
     <g:description>test USB Rechargeable Bike Light description price</g:description>
     <g:availability>2</g:availability>
     <g:price>78.00 GBP</g:price>
