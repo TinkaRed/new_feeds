@@ -41,8 +41,8 @@
   </item>
 
   <item>
-    <g:id>QA-03</g:id>
-    <g:title>17.12_xml - test USB Rechargeable Bike Light</g:title>
+    <g:id>QA-04</g:id>
+    <g:title>17.12_xml - test USB Rechargeable Silver Light</g:title>
     <g:description>test USB Rechargeable Bike Light description price</g:description>
     <g:availability>2</g:availability>
     <g:price>78.00 GBP</g:price>
