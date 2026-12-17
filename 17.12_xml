@@ -27,7 +27,7 @@
     <g:compare_price>800</g:compare_price>
     <g:color>magic color</g:color>
     <g:size_guide>[{"product_size":"xmlM"},{"product_size":"L"},{"product_size":"XL"}]</g:size_guide>
-    <g:technical_specs>[{"frame_material":"xmlAluminum"},{"brakes":"xmlHydraulic Disc"}}]</g:technical_specs>
+    <g:technical_specs>[{"frame_material":"xmlAluminum"},{"brakes":"xmlHydraulic Disc"}]</g:technical_specs>
   </item>
 
   <item>
