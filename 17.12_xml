@@ -5,14 +5,14 @@
 
   <item>
     <g:id>QA-01</g:id>
-    <g:title>new 17.12_xml test High Pressure Bike Pump in blue</g:title>
-    <g:description>test High Pressure Bike Pump description</g:description>
-    <g:availability>2</g:availability>
-    <g:price>45.00 GBP</g:price>
+    <g:title>updated 17.12_xml test High Pressure Bike Pump in blue</g:title>
+    <g:description>updated High Pressure Bike Pump description</g:description>
+    <g:availability>5</g:availability>
+    <g:price>145.00 GBP</g:price>
     <g:compare_price>600</g:compare_price>
-    <g:color>red</g:color>
+    <g:color>updated</g:color>
     <g:image>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxm_mDqmiwNEiHFGW-L9fng4ZC5cW-9N5IZQCIwu0fng&s</g:image>
-    <g:sku>sku-redColor</g:sku>
+    <g:sku>sku-updated</g:sku>
     <g:size_guide>[{"product_size":"xmlM"},{"product_size":"L"},{"product_size":"XL"}]</g:size_guide>
     <g:technical_specs>[{"frame_material":"xmlAluminum"},{"brakes":"xmlHydraulic Disc"}]</g:technical_specs>
     <g:clothing_specs>[{"length_M":"xml100 inch"},{"length_L":"xml150 inch"}]</g:clothing_specs>
