@@ -5,15 +5,15 @@
   "products": [
     {
       "id": "PR1",
-      "title": "10.11_TEST jsonForTask2_WITH_VARIANTS",
-      "description": "jsonForTask2_WITH_VARIANTS - description",
+      "title": "updated 10.11_TEST jsonForTask2_WITH_VARIANTS",
+      "description": "updated jsonForTask2_WITH_VARIANTS - description",
       "image_url": "https://checkout.ribblecycles.co.uk/media/catalog/product/a/l/allroad_al_tiagra_1.png",
       "variants": [
         {
           "id": "VAR1",
-          "brand": "Chain brand",
-          "price": 15.00,
-          "size": "S",
+          "brand": "updated Chain brand",
+          "price": 115.00,
+          "size": "XS",
           "in_stock": 1
         },
         {
